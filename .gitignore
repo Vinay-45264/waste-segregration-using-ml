@@ -1,0 +1,127 @@
+# ============================================================
+# Waste Segregation Project - .gitignore
+# ============================================================
+
+# -------------------------------------------------------
+# Environment & Secrets
+# -------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# -------------------------------------------------------
+# Python
+# -------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# -------------------------------------------------------
+# Virtual Environment
+# -------------------------------------------------------
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# -------------------------------------------------------
+# Jupyter Notebooks
+# -------------------------------------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# -------------------------------------------------------
+# TensorFlow / Keras / ML
+# -------------------------------------------------------
+# Trained model files (large binaries — store in cloud/DVC)
+*.h5
+*.keras
+*.pb
+*.tflite
+*.onnx
+*.pkl
+*.joblib
+
+# TensorFlow logs
+logs/
+runs/
+
+# -------------------------------------------------------
+# Dataset (large files — use DVC, Git LFS, or cloud storage)
+# -------------------------------------------------------
+dataset/
+dataset.zip
+*.zip
+*.tar.gz
+*.tar.bz2
+
+# -------------------------------------------------------
+# Generated Outputs & Captures
+# -------------------------------------------------------
+outputs/
+serial_output/*.jpg
+serial_output/*.png
+src/*.jpg
+src/*.png
+conf_mat.png
+training_history.png
+
+# -------------------------------------------------------
+# Arduino / ESP32 / PlatformIO Build Artifacts
+# -------------------------------------------------------
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# -------------------------------------------------------
+# IDE & Editor Files
+# -------------------------------------------------------
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+
+# Spyder
+.spyderproject.cfg
+.spyproject/
+
+# -------------------------------------------------------
+# OS Generated Files
+# -------------------------------------------------------
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.nfs*
+
+# -------------------------------------------------------
+# Miscellaneous
+# -------------------------------------------------------
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
